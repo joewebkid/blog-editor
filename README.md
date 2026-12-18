@@ -1,9 +1,15 @@
-# blog-editor
+**English** | [Русский](README.ru.md)
 
-Выбор тем по метрикам, подготовка брифов и проверка Markdown-статей. Адаптируйте пути и поля шаблона под свой сайт. Подставляйте аналитику локально.
+# Blog Editor
 
-## Установка
+Rank blog topics using search and traffic data, prepare briefs and review Markdown articles. Adapt the [template](references/ARTICLE_TEMPLATE.md) and file paths to your site. Keep analytics exports local.
 
-Скопируйте папку репозитория в `~/.codex/skills/blog-editor`, сохранив структуру файлов. В новой сессии Codex вызовите `$blog-editor` и опишите задачу.
+## Installation
 
-[Инструкции навыка](SKILL.md)
+Copy the repository contents into `~/.codex/skills/blog-editor/`, keeping the directory structure intact. Start a new Codex session.
+
+## Example
+
+> `$blog-editor` Rank three topics using my analytics export and explain each score.
+
+[Skill instructions (in Russian)](SKILL.md)
