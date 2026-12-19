@@ -1,7 +1,6 @@
 ---
 name: blog-editor
 description: Plan a company blog, rank topics using search and traffic data, prepare editorial briefs, draft or refresh Markdown articles, and audit content for accuracy and SEO. Use when deciding what to publish next or whether an existing URL should be updated.
-user-invocable: true
 ---
 
 # Blog Editor
