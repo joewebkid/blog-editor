@@ -8,6 +8,15 @@ user-invocable: true
 
 Follow the user's requested language and the publication's style. Preserve the source language when editing unless translation is requested. The bundled references use Russian examples. Adapt their wording, language tags, paths and metadata to the actual site.
 
+## Detect the publishing environment
+
+Read a project-local blog-profile.md when available. Otherwise identify the content source from real routes, repo configuration and sample posts. Confirm only ambiguous choices. Use the site's language, taxonomy, owner, dates and output policy. Paths below are fallback examples for Markdown projects. Never create an unrelated directory tree.
+
+- Markdown, MDX or static sites: infer the glob, metadata schema, slug and validation command from existing posts. Preserve custom fields.
+- WordPress, Tilda or another CMS: use authorized reads, public pages or supplied exports. Map actual fields and categories. Return a portable draft in chat or an agreed file unless explicitly authorized to write in the CMS.
+- No repository: work from the supplied URL or text. Mark unavailable analytics and missing evidence. Without a verified author provide an unsigned draft if requested and block publication only.
+- Save a profile only when requested. See [profile fields](references/profile.md). Never persist credentials.
+
 ## Choose a mode
 
 - `research` — Find and score topics for a shortlist or content calendar. Do not write an article.
@@ -49,7 +58,7 @@ Save the shortlist in `content-ops/inbox/YYYY-MM-DD.md`. Start with the date, da
 
 Create a brief for a topic scoring at least 70 or one explicitly chosen by the user. A user selection can override ranking preferences. Keep unresolved evidence gaps visible. Save to `content-ops/briefs/<slug>.md`.
 
-Include primary and secondary intent, target reader, task and next step. State the thesis in one paragraph. Identify related coverage and the distinct contribution. Outline H2/H3 headings, useful tables, checklists, code and examples. List claims needing proof, primary sources, verified internal links, a relevant service or case and acceptance criteria. Select an appropriate author only from verified project profiles. If no author is approved, stop at the brief and flag the missing attribution.
+Include primary and secondary intent, target reader, task and next step. State the thesis in one paragraph. Identify related coverage and the distinct contribution. Outline H2/H3 headings, useful tables, checklists, code and examples. List claims needing proof, primary sources, verified internal links, a relevant service or case and acceptance criteria. Select an appropriate author only from verified project profiles. Flag missing attribution and leave the byline blank for drafts.
 
 ## Draft a new article
 
@@ -69,7 +78,7 @@ Run two separate passes. In audit mode, identify each problem, point to the affe
 
 **Evidence and editing.** Verify dates, versions, amounts, percentages, rules and quotations. For news, establish what happened, when and who confirmed it. Describe future events as future. Check every attribution. Remove repetitive introductions, self-praise, artificial contrasts and keyword-only sections. Keep useful comparisons and limitations.
 
-**Repository and SEO.** Validate YAML delimiters and syntax. Align the title, SEO fields and H1 intent. Verify categories against `config/blogCategories.js` or the project's actual registry. Check slug uniqueness, internal routes, intent overlap, source coverage and supported Markdown. Flag checks that could not be completed.
+**Repository and SEO.** Validate YAML delimiters and syntax. Align the title, SEO fields and H1 intent. Verify categories against the actual category list. Check slug uniqueness, internal routes, intent overlap, source coverage and supported Markdown. Flag checks that could not be completed.
 
 Save the report in `content-ops/reports/<slug>-YYYY-MM-DD.md` when writing is in scope. List questions requiring human confirmation separately.
 

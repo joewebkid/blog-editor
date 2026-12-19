@@ -4,6 +4,16 @@
 
 Choose what to write next and which existing pages to update. Blog Editor compares topic ideas with your Markdown archive, checks the evidence behind each idea and explains its ranking. You can also use it to brief a writer, draft an article or audit a single post.
 
+## Shared installer
+
+[Choose one installation method](https://github.com/joewebkid/codex-skills). Git, Codex CLI, Node.js 22.16+.
+
+```sh
+npx github:joewebkid/codex-skills install blog-editor --en
+```
+
+Start with a local draft. Connect your own CMS only when needed. [Project profile](references/profile.md)
+
 ## Installation
 
 With Git and Node.js installed, choose one scope. Run this from the project root for a project-only installation.
